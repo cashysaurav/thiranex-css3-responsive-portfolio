@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saurav Kumar | Responsive Web Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="navbar">
+      <div class="logo">Saurav.dev</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="theme-toggle" class="theme-btn" aria-label="Toggle Light/Dark Mode">
+        🌙 Dark Mode
+      </button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Hero Section -->
+    <section id="about" class="hero-card">
+      <div class="hero-content">
+        <h1>Saurav Kumar</h1>
+        <p class="subtitle">Frontend Web Developer & BCA Student at Galgotias University</p>
+        <p class="bio">Engineering pixel-perfect, fully responsive, and accessible web interfaces using modern CSS3 Grid, Flexbox, and semantic architectures.</p>
+      </div>
+    </section>
+
+    <!-- Skills Grid -->
+    <section id="skills" class="section-block">
+      <h2>Technical Architecture</h2>
+      <div class="grid-layout">
+        <article class="card">
+          <h3>CSS Grid Systems</h3>
+          <p>Two-dimensional page layouts with auto-fit responsive columns adapting across mobile, tablet, and desktop.</p>
+        </article>
+        <article class="card">
+          <h3>Flexbox Alignment</h3>
+          <p>Precision one-dimensional component alignment for navigation headers, action bars, and cards.</p>
+        </article>
+        <article class="card">
+          <h3>Dynamic Theming</h3>
+          <p>Root-level CSS custom properties enabling instant light and dark mode state switching.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section id="projects" class="section-block">
+      <h2>Internship Milestones</h2>
+      <div class="grid-layout">
+        <article class="card">
+          <h3>Task 1: Semantic HTML5 & WCAG</h3>
+          <p>Accessible document outline with ARIA landmarks and keyboard tab navigation.</p>
+        </article>
+        <article class="card">
+          <h3>Task 2: Advanced CSS3 Architecture</h3>
+          <p>Mobile-first responsive layout with CSS Grid, Flexbox, and Light/Dark theme switcher.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-block">
+      <h2>Contact</h2>
+      <form class="contact-form">
+        <div class="form-row">
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email" required>
+        </div>
+        <textarea rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit" class="submit-btn">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Saurav Kumar | Thiranex Web Development Internship</p>
+  </footer>
+
+  <script>
+    const toggleBtn = document.getElementById('theme-toggle');
+    const htmlEl = document.documentElement;
+
+    toggleBtn.addEventListener('click', () => {
+      const currentTheme = htmlEl.getAttribute('data-theme');
+      const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+      htmlEl.setAttribute('data-theme', newTheme);
+      toggleBtn.textContent = newTheme === 'light' ? '🌙 Dark Mode' : '☀️ Light Mode';
+    });
+  </script>
+</body>
+</html>
